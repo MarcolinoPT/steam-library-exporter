@@ -27,7 +27,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - name: Review pull request with Robin
-        uses: antongulin/robin@c96f54a4abd07090f37aefa3f9654b489808389c
+        uses: antongulin/robin@a31f9735129fc4945d216aa6dd6b68a98209820a
         with:
           llm-api-key: ${{ secrets.LLM_API_KEY }}
           llm-base-url: ${{ secrets.LLM_BASE_URL }}
